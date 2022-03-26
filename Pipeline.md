@@ -27,7 +27,7 @@ Time without pipelining: (I didn't event wait it took too long)
 
 # Transactions
 
-With transactions you queue up multiple commands and execute them all at once. With RedisKM you can easily do that with client.createTransaction:
+With transactions, you queue up multiple commands and execute them all at once. With RedisKM you can easily do that with client.createTransaction:
 
 ```kotlin
 val result = client.createTransaction { 
