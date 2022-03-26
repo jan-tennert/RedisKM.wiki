@@ -27,7 +27,7 @@ user.set("firstName", "John") //now the first name gets changed
 println(user.get())
 ```
 And also with json primitives like json:
-```
+```kotlin
 //lets assume the user has a field called "hasCar"
 val hasCar = user.get<RedisJsonPrimitive>("hasCar") //no database call
 hasCar.toggle() //boolean gets toggled
