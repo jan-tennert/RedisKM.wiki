@@ -1,2 +1,4 @@
 - [Home](https://github.com/jan-tennert/RedisKM/wiki)
 - [Json](https://github.com/jan-tennert/RedisKM/wiki/Json)
+- [Geo](https://github.com/jan-tennert/RedisKM/wiki/Geo)
+- [Lists, Hashes, Sorted Sets, Sets](https://github.com/jan-tennert/RedisKM/wiki/Collections)
