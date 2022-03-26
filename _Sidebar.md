@@ -1,0 +1,2 @@
+- [Home](https://github.com/jan-tennert/DiscordKM/wiki)
+- [Json](https://github.com/jan-tennert/DiscordKM/wiki/Json)
