@@ -2,7 +2,7 @@ Like the json module, the collections in redis can be changed without changing t
 
 For example in lists (normal kotlin lists):
 ```kotlin
-val list = client.getList<RedisList>("list") //no call
+val list = client.getList("list") //no call
 list.add("Some value") //now the list got a new value
 ```
 
