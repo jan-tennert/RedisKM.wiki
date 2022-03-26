@@ -1,2 +1,2 @@
-- [Home](https://github.com/jan-tennert/DiscordKM/wiki)
-- [Json](https://github.com/jan-tennert/DiscordKM/wiki/Json)
+- [Home](https://github.com/jan-tennert/RedisKM/wiki)
+- [Json](https://github.com/jan-tennert/RedisKM/wiki/Json)
