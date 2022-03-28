@@ -43,5 +43,5 @@ val transaction = client.createTransaction()
 transaction.queueCommands(RawCommand("SET", "key", "value"))
 transaction.queueCommands(RawCommand("GET", "key"))
 transaction.queueCommands(RawCommand("PING"))
-val result= transaction.execAll()
+val result = transaction.execAll()
 ```
